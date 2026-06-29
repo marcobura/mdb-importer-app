@@ -1,0 +1,15 @@
+.vs/
+.vscode/
+bin/
+obj/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.nupkg
+packages/
+TestResults/
+*.log
